@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <h2>Library</h2>
+
+      <div class="library"></div>
+
+      <h3>Books in Library</h3>
+
+      <div class="addBook">
+        <button class="addBookButton">Add Book</button>
+
+        <div class="formForBook">
+          <form action="">
+            <!-- Book Title -->
+            <div class="form-group">
+              <label for="title">Book Title</label>
+              <input
+                class="inputLine"
+                type="text"
+                name="title"
+                id="title"
+                required
+              />
+            </div>
+
+            <!-- Book Author -->
+            <div class="form-group">
+              <label for="author">Book Author</label>
+              <input
+                required
+                class="inputLine"
+                type="text"
+                name="author"
+                id="author"
+              />
+            </div>
+
+            <!-- Book Pages and Read? -->
+            <div class="pages-and-yesorno">
+              <!-- Pages -->
+              <div class="form-group">
+                <label for="pages">Book Pages</label>
+                <input
+                  class="inputLine"
+                  type="number"
+                  name="pages"
+                  id="pages"
+                  required
+                />
+              </div>
+
+              <!-- Yes or No -->
+              <fieldset aria-required="true">
+                <legend>Have you readed this book?</legend>
+
+                <div>
+                  <input
+                    type="radio"
+                    id="yesRead"
+                    name="read"
+                    value="yes"
+                    checked
+                  />
+                  <label for="yes">yes</label>
+                </div>
+
+                <div>
+                  <input type="radio" id="noRead" name="read" value="no" />
+                  <label for="no">no</label>
+                </div>
+              </fieldset>
+            </div>
+
+            <button class="submitForm" type="submit">Submit</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <p class="title">Canción de hielo y fuego</p>
+          <p class="author">George R. R. Martin</p>
+          <p class="pages">835</p>
+          <p class="readed">Not readed yet</p>
+          <button class="deleteCard">Delete</button>
+        </div>
+        <div class="card">
+          <p class="title">1984</p>
+          <p class="author">George Orwell</p>
+          <p class="pages">328</p>
+          <p class="readed">Not readed yet</p>
+          <button class="deleteCard">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="library.js"></script>
+  </body>
+</html>
